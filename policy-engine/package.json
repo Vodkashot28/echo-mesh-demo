@@ -1,0 +1,20 @@
+{
+  "name": "policy-engine",
+  "version": "0.1.0",
+  "description": "Agent permission engine with split-key architecture for TON Wallet v5",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "@ton/ton": "^13.0.0",
+    "@ton/crypto": "^3.2.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0"
+  }
+}

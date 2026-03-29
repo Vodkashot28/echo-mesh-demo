@@ -1,0 +1,53 @@
+### **EchoMesh Agent Layer: Finalized Project Overview**
+
+**Tagline:** “The secure operating system for AI agents on TON.” [1]
+
+---
+
+### **1. Executive Summary**
+EchoMesh addresses the **trust gap** in agent-based wallet management by providing a policy-first infrastructure [2]. It bridges the gap between AI autonomy and user security by combining an **Agent Permission Engine** with a standardized **TON-MCP Gateway**, ensuring agents operate within strict, user-defined guardrails [2, 3].
+
+---
+
+### **2. Core Pillars** [3]
+*   **Agent Permission Engine (Infrastructure):** Employs a **Split-Key Architecture** where the user retains the owner key while the agent operates via a limited operator key. **Wallet v5** smart contracts enforce granular policies, such as daily spending limits and whitelisted dApps.
+*   **TON-MCP Gateway (Ecosystem Multiplier):** Provides a standardized Model Context Protocol (MCP) implementation for TON. This allows AI models to seamlessly query balances, Jettons, NFTs, and DNS, serving as a foundational tool for other developers.
+*   **EchoBot Demo (User-Facing):** A Telegram Mini App that serves as the interface for users to configure agents, set policies, and monitor actions through tools like the **Safe Trader** and **Artifact Auditor**.
+
+---
+
+### **3. TON Primitive Integration** [2]
+*   **Wallet v5:** Enables flexible permissions and multi-credential support.
+*   **TON Storage:** Hosts immutable lineage logs, providing transparency into agent reasoning.
+*   **TON DNS:** Allows for human-readable agent communication.
+*   **TON Connect:** Facilitates secure Telegram login and policy signing.
+*   **Payment Channels:** Supports fast, low-fee transactions between agents.
+
+---
+
+### **4. MVP Sprint Roadmap** [4-7]
+*   **Phase 1 (Week 1): Policy Engine Foundations.** Scaffolding the split-key model and defining the policy schema for daily spend caps and whitelists.
+*   **Phase 2 (Week 2): TON-MCP Gateway.** Building the adapter for TON primitives and integrating IdentityHub for agent verification.
+*   **Phase 3 (Week 2–3): Transparency Layer.** Integrating TON Storage for immutable reasoning logs and building the “Why?” query functionality.
+*   **Phase 4 (Week 3): EchoBot Demo.** Developing the Telegram Mini App (React/Vite) and launching the Safe Trader and Artifact Auditor bots.
+*   **Phase 5 (Final Days): Hackathon Polish.** Finalizing documentation, recording the demo video, and preparing the judging pitch deck.
+
+---
+
+### **5. Demo Use Case: Safe Trader Bot Flow** [8, 9]
+The Safe Trader bot illustrates the system's security and transparency in action:
+1.  **Setup:** The user logs in via Telegram and sets a policy (e.g., “Max 10 TON/day, only STON.fi trades”) [8].
+2.  **Monitoring:** The bot monitors market conditions and detects risks, such as impermanent loss, via the MCP Gateway [10].
+3.  **Proposal:** The bot suggests a trade to the user (e.g., rebalancing into USDT) [10].
+4.  **Verification:** Upon user approval, the **Policy Engine** confirms the trade is within the daily limit and involves a whitelisted dApp [11].
+5.  **Execution & Transparency:** The trade is executed, and its reasoning is logged to TON Storage. The user can click a **“Why?”** button to see the full logic behind the action [9, 11].
+
+---
+
+### **6. Value Proposition & Judging Alignment** [2, 7]
+*   **Technical Execution:** Advanced usage of Wallet v5, MCP, and TON Storage.
+*   **Ecosystem Value:** The MCP Gateway accelerates development for other teams.
+*   **User Potential:** A practical, secure solution for managing assets directly within Telegram.
+*   **Transparency:** Immutable logs eliminate the “black box” effect often associated with AI.
+
+
